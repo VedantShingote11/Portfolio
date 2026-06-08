@@ -36,9 +36,11 @@ export default function Home() {
               <Image
                 src="/assets/my-profile.jpg"
                 alt="profile"
-                width={330}
-                height={330}
+                width={280}
+                height={450}
                 className="rounded-2xl object-cover"
+                priority
+                style={{ width: "100%", maxWidth: "280px", height: "auto", aspectRatio: "280/450" }}
               />
             </div>
           </div>
